@@ -27,5 +27,5 @@
 #       "yes": yup
 #       enabled: "ON"
 
-en:
+pt_BR:
   hello: "Hello world"
