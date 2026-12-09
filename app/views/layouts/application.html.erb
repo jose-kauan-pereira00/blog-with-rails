@@ -24,11 +24,23 @@
   </head>
 
   <body>
-    <div class="bg-primary text-white mb-4 p-4">
+  <!-- Cabeçalho -->
+    <div class="bg-primary text-center text-white mb-4 p-4">
       <%= link_to root_path, class: 'text-white text-decoration-none' do %>
         <h1 class: 'display-4'> Blog - Com Ruby on Rails</h1>
       <% end %>
+      <p class="lead">
+        Olá, aqui você encontrará artigos sobre 
+        programação, tecnologia e carreira.
+      </p>
     </div>
-    <%= yield %>
+
+    <div class="container">
+      <%= yield %>
+    </div>
+
+    <footer class="bg-primary text-center text-white mt-5 p-4">
+      Copyright &copy; <%= Date.current.year %>
+    </footer>
   </body>
 </html>
