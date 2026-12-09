@@ -1,4 +1,3 @@
- 
 rails new blog rails -d postgresql --skip-turbolinks
 bundle add bootstrap
 
