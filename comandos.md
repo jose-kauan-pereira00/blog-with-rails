@@ -14,3 +14,5 @@ rails g scaffold post title author body:text
 ails g model comment post:references author body:text
 
 rails db:migrate
+
+ bin/rails db:prepare
