@@ -15,4 +15,4 @@ ails g model comment post:references author body:text
 
 rails db:migrate
 
- bin/rails db:prepare
+rails db:prepare
